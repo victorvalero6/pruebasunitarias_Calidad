@@ -1,0 +1,12 @@
+{
+  "name": "clasificador-triangulos",
+  "version": "1.0.0",
+  "description": "Clasificador de triángulos con pruebas unitarias usando Jest",
+  "main": "triangulo.js",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
